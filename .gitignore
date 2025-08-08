@@ -1,0 +1,13 @@
+# 日志和依赖项
+node_modules
+npm-debug.log
+
+# 环境变量文件 (包含秘钥)
+.env
+
+# 本地数据库文件
+database.sqlite
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db

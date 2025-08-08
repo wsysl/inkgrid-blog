@@ -1,0 +1,24 @@
+<%- include('partials/header') %>
+
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h2>创建新文章</h2>
+        <form action="/posts" method="POST" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="title" class="form-label">标题</label>
+                <input type="text" id="title" name="title" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label for="content" class="form-label">内容</label>
+                <textarea id="content" name="content" class="form-control" rows="10" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="featuredImage" class="form-label">特色图片</label>
+                <input type="file" id="featuredImage" name="featuredImage" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary">发布</button>
+        </form>
+    </div>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,22 @@
+<%- include('partials/header') %>
+
+<h1>所有文章</h1>
+<div class="post-grid mt-4">
+    <% if (posts.length > 0) { %>
+        <% posts.forEach(post => { %>
+            <div class="card">
+                <a href="/posts/<%= post.id %>">
+                    <img src="<%= post.featuredImage %>" class="card-img-top" alt="<%= post.title %>">
+                </a>
+                <div class="card-body">
+                    <h5 class="card-title"><a href="/posts/<%= post.id %>" class="text-dark text-decoration-none"><%= post.title %></a></h5>
+                    <p class="card-text"><small class="text-muted">作者：<%= post.author.username %> - <%= new Date(post.createdAt).toLocaleDateString() %></small></p>
+                </div>
+            </div>
+        <% }) %>
+    <% } else { %>
+        <p>还没有任何文章。</p>
+    <% } %>
+</div>
+
+<%- include('partials/footer') %>
